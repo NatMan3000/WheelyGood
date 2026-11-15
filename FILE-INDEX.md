@@ -5,6 +5,7 @@
 | File | Retention | Description |
 |------|-----------|-------------|
 | `PRODUCT.md` | permanent | impeccable-skill product context — users, scene sentence, tone, anti-references, strategic principles |
+| `docs/features.md` | reference | v1.1 and v1.2 release notes, status and UI feature list (moved from CLAUDE.md 2026-11-15) |
 | `DESIGN.md` | permanent | impeccable-skill design system doc — colors, type, components, motion, iOS PWA constraints (documented from live code) |
 
 ## plans/
