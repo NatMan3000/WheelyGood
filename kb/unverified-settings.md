@@ -1,3 +1,10 @@
+---
+type: reference
+title: "Settings still pending verification"
+description: "Which wheel and game settings in the WheelyGood data files were still unconfirmed drafts when the Draft flag was bulk-cleared on 31 May 2026, grouped by category."
+topics: [wheelygood, sim-racing, fanatec, settings, verification]
+---
+
 # Settings still pending verification
 
 **As of 2026-05-31, the `unverified` / "Draft" flag was bulk-cleared from all data files** so no Draft badges show in the app. This file records which settings were *still draft* at that point — i.e. Kai-authored values that had **not** been confirmed against the real on-wheel / in-game menus. Re-check these against the physical hardware or game when convenient.
