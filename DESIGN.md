@@ -38,4 +38,4 @@ Documented from the live code (src/index.css + component classes), 2026-07-11.
 
 ## iOS PWA constraints (load-bearing)
 
-See CLAUDE.md "Mobile / iOS safe-area gotchas" — black-translucent status bar, env(safe-area-inset-*) handling, box-content sticky bars. Do not regress these.
+See AGENTS.md "Mobile / iOS safe-area gotchas" — black-translucent status bar, env(safe-area-inset-*) handling, box-content sticky bars. Do not regress these.
